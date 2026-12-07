@@ -1,0 +1,18 @@
+{
+  "Fetal Abdomen": {
+    "Standard abdominal plane": ["AC — abdominal circumference"]
+  },
+  "Fetal Femur": {
+    "Femur plane": ["FL — femur length"]
+  },
+  "Fetal Cerebellum": {
+    "Transcerebellar": ["TCD — transverse cerebellar diameter"]
+  },
+  "Fetal Head": {
+    "Transventricular": ["Lateral ventricular width (only after plane and landmark review)"],
+    "Transthalamic": ["HC — head circumference", "BPD — biparietal diameter", "OFD — occipitofrontal diameter"]
+  },
+  "Fetal Kidneys": {
+    "Renal plane": ["Renal pelvis diameter (only after clinical plane confirmation)"]
+  }
+}
